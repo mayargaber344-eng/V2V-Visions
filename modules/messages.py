@@ -14,7 +14,7 @@ def make_object(tid, class_name, inside, speed, direction, dist, side, lateral, 
         "id": int(tid),
         "class": class_name,
         "in_zone": bool(inside),
-        "speed_kmh": rnd(speed) if has_speed else None,
+        "speed_mps": rnd(speed) if has_speed else None,
         "direction": direction if has_speed else None,   # toward / away
         "distance_m": rnd(dist),                         # ground distance
         "position": side,                                # LEFT / CENTER / RIGHT
