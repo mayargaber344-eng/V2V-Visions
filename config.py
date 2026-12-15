@@ -2,7 +2,7 @@
 All settings of the project in ONE place.
 Change values here only - the other files just read them.
 """
-
+from pathlib import Path
 # =========================================================
 # Files
 # =========================================================
@@ -13,7 +13,8 @@ POINTS_FILE = "zone_points.json"      # delete this file to select the zone agai
 # =========================================================
 # Detection + tracking
 # =========================================================
-MODEL_PATH = r"D:\Graduation Project\AI Layer\Testing\best.pt"
+BASE_DIR = Path(__file__).resolve().parent
+MODEL_PATH = BASE_DIR / "best.pt"
 TRACKER = "my_bytetrack.yaml"         # must be next to main.py (or use "bytetrack.yaml")
 IMGSZ = 960
 CONF = 0.1                            # low on purpose: the tracker filters with its own thresholds
