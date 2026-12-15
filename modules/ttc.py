@@ -20,7 +20,7 @@ def risk_of(ttc):
 
 def compute_ttc(inside, speed_mps, direction, side, wy, d):
     """TTC = gap to the camera / closing speed. Returns seconds or None."""
-    if not (inside and speed_kmh is not None
+    if not (inside and speed_mps is not None
             and direction == "toward" and side == "CENTER"):
         return None
 
