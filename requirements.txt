@@ -1,7 +1,7 @@
 # Core application
 streamlit
 ultralytics
-opencv-python
+opencv-python-headless
 numpy
 pandas
 streamlit-image-coordinates
