@@ -13,10 +13,10 @@ assessment and knowledge sharing.
 
 ## Demo
 
-**Demo / deployed app:** Not available yet. The project is currently intended to run locally.
+**Demo / deployed app:** 
 
-When a public demo is deployed, add its URL here:
-`[Open the V2X Vision Demo](YOUR_DEMO_URL)`
+ a public demo is deployed,  its URL here:
+`[Open the V2X Vision Demo](https://v2v-visions-j5b2ycneaqmyxpaikkkjtu.streamlit.app/)`
 
 ## Features
 
