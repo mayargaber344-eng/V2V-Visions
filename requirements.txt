@@ -1,0 +1,6 @@
+# Core application
+streamlit
+ultralytics
+opencv-python
+numpy
+pandas
