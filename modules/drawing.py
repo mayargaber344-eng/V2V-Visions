@@ -23,7 +23,7 @@ def make_labels(class_name, tid, speed, direction, inside, dist, side, lateral, 
     """Build the 3 text lines. Returns (label, loc_label, ttc_label, ttc_color)."""
     parts = [f"{class_name} #{tid}"]
     if speed is not None and inside:
-        parts.append(f"{speed:.0f} km/h {direction}")
+        parts.append(f"{speed:.2f} m/s {direction}")
     if dist is not None:
         parts.append(f"{dist:.2f} m")
     label = " | ".join(parts)
