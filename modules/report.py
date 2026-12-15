@@ -15,8 +15,8 @@ def build_rows(speed_est, stats):
         rows.append({
             "id": int(tid),
             "class": stats.class_of[tid],
-            "speed_median_kmh": rnd(np.median(vals)) if measured else None,
-            "speed_max_kmh": rnd(max(vals)) if measured else None,
+            "speed_median_m/s": rnd(np.median(vals)) if measured else None,
+            "speed_max_m/s": rnd(max(vals)) if measured else None,
             "direction": speed_est.direction.get(tid) if measured else None,
             "closest_distance_m": rnd(stats.min_dist.get(tid)),
             "last_position": stats.last_side.get(tid),
