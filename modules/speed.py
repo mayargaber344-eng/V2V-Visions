@@ -10,7 +10,7 @@ from modules.utils import ema
 class SpeedEstimator:
     def __init__(self):
         self.history = defaultdict(deque)   # id -> [(t, world_x, world_y), ...]
-        self.speed = {}                     # id -> smoothed speed (km/h)
+        self.speed = {}                     # id -> smoothed speed (m/s)
         self.direction = {}                 # id -> "toward" / "away"
         self.log = defaultdict(list)        # id -> all speeds (for the final summary)
 
@@ -35,8 +35,8 @@ class SpeedEstimator:
         else:
             dist_moved = float(np.hypot(x1 - x0, y1 - y0))
 
-        raw = dist_moved / dt * 3.6
-        if raw > cfg.MAX_SPEED_KMH:
+        raw = dist_moved / dt 
+        if raw > cfg.MAX_SPEED_KMH/3.6:
             return
 
         self.speed[tid] = ema(self.speed.get(tid), raw, cfg.SMOOTHING)
