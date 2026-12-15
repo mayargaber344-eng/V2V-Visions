@@ -227,7 +227,7 @@ def setup_ui(vid, video_path, video_name, profile, D):
 # =========================================================
 def run_analysis(vid, video_path, video_name, profile, params):
     cfg.apply(
-        MODEL_PATH=params["model_path"], CONF=params["conf"], IMGSZ=params["imgsz"],
+        MODEL_PATH=str(cfg.BASE_DIR / "best.pt"), CONF=params["conf"], IMGSZ=params["imgsz"],
         TRACKER=params["tracker"], DISTANCE_ON_GROUND=params["dist_ground"],
         CENTER_TOLERANCE_M=params["center_tol"], DISTANCE_METHOD="homography",
         ROAD_WIDTH_M=profile["road_width_m"], ROAD_LENGTH_M=profile["road_length_m"],
