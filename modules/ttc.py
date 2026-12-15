@@ -18,13 +18,13 @@ def risk_of(ttc):
     return "LOW"
 
 
-def compute_ttc(inside, speed_kmh, direction, side, wy, d):
+def compute_ttc(inside, speed_mps, direction, side, wy, d):
     """TTC = gap to the camera / closing speed. Returns seconds or None."""
     if not (inside and speed_kmh is not None
             and direction == "toward" and side == "CENTER"):
         return None
 
-    closing_mps = speed_kmh / 3.6
+    closing_mps = speed_mps 
     # ground gap along the road (NOT the 3D distance that includes camera height)
     gap_m = (cfg.CAMERA_Y_M - wy) if cfg.DISTANCE_METHOD == "homography" else d
 
