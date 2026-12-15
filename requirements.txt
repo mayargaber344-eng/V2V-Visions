@@ -6,3 +6,4 @@ numpy
 pandas
 streamlit-image-coordinates
 lap
+imageio-ffmpeg
